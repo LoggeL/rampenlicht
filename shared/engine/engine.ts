@@ -132,6 +132,7 @@ function applyResolve(state: GameState, cards: CardsData) {
 
     const probenpause = actionsActive && commit.actionId === 'probenpause';
     for (const actorId of deployed) {
+      p.deployedHistory.push(actorId);
       if (!p.usedActorIds.includes(actorId)) p.usedActorIds.push(actorId);
       removeOne(p.hand, actorId);
       if (!(probenpause && actorId === commit.actorId)) p.garderobe.push(actorId);

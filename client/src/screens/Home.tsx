@@ -1,5 +1,6 @@
 import { ChevronDown, Drama, LogIn, Theater } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
+import { AuthPanel } from '../components/AuthPanel';
 import { useGame } from '../context/GameContext';
 import { getStoredNickname, storeNickname } from '../lib/socket';
 
@@ -94,6 +95,7 @@ export function Home() {
             </p>
           </div>
         )}
+        <AuthPanel />
       </div>
     </div>
   );

@@ -3,7 +3,11 @@ import type { ClientToServerEvents, ServerToClientEvents } from '../../../shared
 
 export type GameSocket = Socket<ServerToClientEvents, ClientToServerEvents>;
 
-export const socket: GameSocket = io({ transports: ['websocket'], autoConnect: true });
+export const socket: GameSocket = io({
+  transports: ['websocket'],
+  autoConnect: true,
+  auth: (cb) => cb({ token: localStorage.getItem('rampenlicht.token') }),
+});
 
 export function getPlayerKey(): string {
   let key = localStorage.getItem('rampenlicht.playerKey');

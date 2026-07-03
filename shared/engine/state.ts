@@ -28,6 +28,7 @@ export interface PlayerState {
   applaus: number;
   scenesWon: number;
   usedActorIds: string[]; // je eingesetzt (Frisches Gesicht)
+  deployedHistory: string[]; // jeder Einsatz, mit Wiederholungen (Statistik)
   commit: Commit | null;
   mulliganUsed: boolean;
 }
@@ -137,6 +138,7 @@ export function setupGame(
       applaus: 0,
       scenesWon: 0,
       usedActorIds: [],
+      deployedHistory: [],
       commit: null,
       mulliganUsed: false,
     };
