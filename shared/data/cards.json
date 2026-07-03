@@ -1,0 +1,420 @@
+{
+  "actors": [
+    {
+      "id": "Carina",
+      "name": "Carina",
+      "subtitle": "Drusilla",
+      "photo": "/cards/Carina.webp",
+      "e": 11,
+      "bp": 10,
+      "im": 3,
+      "ch": 8,
+      "klasse": "star",
+      "special": "routine"
+    },
+    {
+      "id": "Elena",
+      "name": "Elena",
+      "subtitle": "Lucy",
+      "photo": "/cards/Elena.webp",
+      "e": 7,
+      "bp": 8,
+      "im": 5,
+      "ch": 6,
+      "klasse": "star"
+    },
+    {
+      "id": "Fernanda",
+      "name": "Fernanda",
+      "subtitle": "Tante Heideltraut von Storchensumpf",
+      "photo": "/cards/Fernanda.webp",
+      "e": 6,
+      "bp": 6,
+      "im": 5,
+      "ch": 5,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Fynn",
+      "name": "Fynn",
+      "subtitle": "Pater Rabanus",
+      "photo": "/cards/Fynn.webp",
+      "e": 5,
+      "bp": 5,
+      "im": 5,
+      "ch": 4,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Hendrik",
+      "name": "Hendrik",
+      "subtitle": "Karl",
+      "photo": "/cards/Hendrik.webp",
+      "e": 1,
+      "bp": 3,
+      "im": 2,
+      "ch": 3,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Jakob",
+      "name": "Jakob",
+      "subtitle": "Bruno",
+      "photo": "/cards/Jakob.webp",
+      "e": 2,
+      "bp": 4,
+      "im": 3,
+      "ch": 3,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Jonas",
+      "name": "Jonas",
+      "subtitle": "Vetter Viktor",
+      "photo": "/cards/Jonas.webp",
+      "e": 8,
+      "bp": 8,
+      "im": 5,
+      "ch": 6,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Jule",
+      "name": "Jule",
+      "subtitle": "Motte",
+      "photo": "/cards/Jule.webp",
+      "e": 3,
+      "bp": 4,
+      "im": 4,
+      "ch": 4,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Julian",
+      "name": "Julian",
+      "subtitle": "Richter",
+      "photo": "/cards/Julian.webp",
+      "e": 12,
+      "bp": 5,
+      "im": 10,
+      "ch": 7,
+      "klasse": "star"
+    },
+    {
+      "id": "Lena",
+      "name": "Lena",
+      "subtitle": "Nyx",
+      "photo": "/cards/Lena.webp",
+      "e": 3,
+      "bp": 3,
+      "im": 5,
+      "ch": 3,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Lina",
+      "name": "Lina",
+      "subtitle": "Fiona",
+      "photo": "/cards/Lina.webp",
+      "e": 8,
+      "bp": 9,
+      "im": 6,
+      "ch": 6,
+      "klasse": "star"
+    },
+    {
+      "id": "LinaK",
+      "name": "Lina K.",
+      "subtitle": "Athene",
+      "photo": "/cards/LinaK.webp",
+      "e": 3,
+      "bp": 3,
+      "im": 4,
+      "ch": 3,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Logge",
+      "name": "Logge",
+      "subtitle": "Bote / Diener",
+      "photo": "/cards/Logge.webp",
+      "e": 11,
+      "bp": 6,
+      "im": 10,
+      "ch": 8,
+      "klasse": "star"
+    },
+    {
+      "id": "Louis",
+      "name": "Louis",
+      "subtitle": "Graf Thaddäus von Falkenstein",
+      "photo": "/cards/Louis.webp",
+      "e": 7,
+      "bp": 9,
+      "im": 3,
+      "ch": 6,
+      "klasse": "stamm",
+      "special": "graf"
+    },
+    {
+      "id": "Marcella",
+      "name": "Marcella",
+      "subtitle": "Suzie",
+      "photo": "/cards/Marcella.webp",
+      "e": 2,
+      "bp": 3,
+      "im": 4,
+      "ch": 3,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Max",
+      "name": "Max",
+      "subtitle": "Bill",
+      "photo": "/cards/Max.webp",
+      "e": 7,
+      "bp": 3,
+      "im": 8,
+      "ch": 5,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Maximilian",
+      "name": "Maximilian",
+      "subtitle": "Zeitungsausträger",
+      "photo": "/cards/Maximilian.webp",
+      "e": 10,
+      "bp": 3,
+      "im": 10,
+      "ch": 6,
+      "klasse": "stamm",
+      "special": "urgestein"
+    },
+    {
+      "id": "Nela",
+      "name": "Nela",
+      "subtitle": "Felia",
+      "photo": "/cards/Nela.webp",
+      "e": 7,
+      "bp": 8,
+      "im": 6,
+      "ch": 6,
+      "klasse": "star"
+    },
+    {
+      "id": "Nele",
+      "name": "Nele",
+      "subtitle": "Prinzessin Iset",
+      "photo": "/cards/Nele.webp",
+      "e": 8,
+      "bp": 9,
+      "im": 4,
+      "ch": 6,
+      "klasse": "stamm",
+      "special": "prinzessin"
+    },
+    {
+      "id": "Niko",
+      "name": "Niko",
+      "subtitle": "Praktikant Emil",
+      "photo": "/cards/Niko.webp",
+      "e": 8,
+      "bp": 9,
+      "im": 6,
+      "ch": 6,
+      "klasse": "star",
+      "special": "praktikant"
+    },
+    {
+      "id": "Nora",
+      "name": "Nora",
+      "subtitle": "Agnes",
+      "photo": "/cards/Nora.webp",
+      "e": 11,
+      "bp": 9,
+      "im": 6,
+      "ch": 7,
+      "klasse": "star"
+    },
+    {
+      "id": "Raphael",
+      "name": "Raphael",
+      "subtitle": "Diener",
+      "photo": "/cards/Raphael.webp",
+      "e": 5,
+      "bp": 5,
+      "im": 6,
+      "ch": 5,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Sebastian",
+      "name": "Sebastian",
+      "subtitle": "Butler Wilson",
+      "photo": "/cards/Sebastian.webp",
+      "e": 13,
+      "bp": 8,
+      "im": 7,
+      "ch": 9,
+      "klasse": "star",
+      "special": "regie"
+    },
+    {
+      "id": "Sophie",
+      "name": "Sophie",
+      "subtitle": "Mia",
+      "photo": "/cards/Sophie.webp",
+      "e": 3,
+      "bp": 5,
+      "im": 3,
+      "ch": 4,
+      "klasse": "newcomer",
+      "special": "frischesGesicht"
+    },
+    {
+      "id": "Theresa",
+      "name": "Theresa",
+      "subtitle": "Clara",
+      "photo": "/cards/Theresa.webp",
+      "e": 6,
+      "bp": 7,
+      "im": 4,
+      "ch": 5,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Till",
+      "name": "Till",
+      "subtitle": "Herr Schniebli",
+      "photo": "/cards/Till.webp",
+      "e": 7,
+      "bp": 9,
+      "im": 2,
+      "ch": 6,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Tobias",
+      "name": "Tobias",
+      "subtitle": "Jacques",
+      "photo": "/cards/Tobias.webp",
+      "e": 8,
+      "bp": 6,
+      "im": 8,
+      "ch": 6,
+      "klasse": "star"
+    },
+    {
+      "id": "Vanessa",
+      "name": "Vanessa",
+      "subtitle": "Persephone",
+      "photo": "/cards/Vanessa.webp",
+      "e": 6,
+      "bp": 6,
+      "im": 6,
+      "ch": 4,
+      "klasse": "stamm"
+    },
+    {
+      "id": "Yunus",
+      "name": "Yunus",
+      "subtitle": "Dr. Adrian Düsterwald",
+      "photo": "/cards/Yunus.webp",
+      "e": 6,
+      "bp": 7,
+      "im": 3,
+      "ch": 5,
+      "klasse": "newcomer",
+      "special": "duesterwald"
+    }
+  ],
+  "actions": [
+    {
+      "id": "souffleuse",
+      "name": "Souffleuse",
+      "description": "Dein Schauspieler erhält +2 auf die gewertete Eigenschaft.",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "regieanweisung",
+      "name": "Regieanweisung",
+      "description": "Dein Schauspieler erhält +1 auf alle Eigenschaften.",
+      "photo": "/cards/Sebastian.webp",
+      "icon": "Megaphone"
+    },
+    {
+      "id": "lichtausfall",
+      "name": "Lichtausfall",
+      "description": "Alle Gegner erhalten −2 auf die gewertete Eigenschaft.",
+      "photo": "/cards/Florian.webp",
+      "icon": "LightbulbOff"
+    },
+    {
+      "id": "tontechnik",
+      "name": "Tontechnik",
+      "description": "Dein Schauspieler erhält +3 Charisma.",
+      "photo": "/cards/Wolfgang.webp",
+      "icon": "Headphones"
+    },
+    {
+      "id": "pyrotechnik",
+      "name": "Pyrotechnik",
+      "description": "Dein Schauspieler erhält +3 Bühnenpräsenz.",
+      "photo": "/cards/Leo.webp",
+      "icon": "Flame"
+    },
+    {
+      "id": "technikprobe",
+      "name": "Technikprobe",
+      "description": "Der Szenen-Twist gilt nicht für deinen Schauspieler.",
+      "photo": "/cards/Christian.webp",
+      "icon": "Wrench"
+    },
+    {
+      "id": "kostuemwechsel",
+      "name": "Kostümwechsel",
+      "description": "Dein Schauspieler kopiert den höchsten Basiswert der gewerteten Eigenschaft auf der Bühne.",
+      "photo": "/cards/Cathrin.webp",
+      "icon": "Shirt"
+    },
+    {
+      "id": "textblackout",
+      "name": "Textblackout",
+      "description": "Der gegnerische Schauspieler mit der höchsten Erfahrung erhält −3.",
+      "icon": "CircleSlash"
+    },
+    {
+      "id": "zweiteBesetzung",
+      "name": "Zweite Besetzung",
+      "description": "Setze 2 Schauspieler ein – der bessere Wert zählt.",
+      "photo": "/cards/Maren.webp",
+      "icon": "Users"
+    },
+    {
+      "id": "probenpause",
+      "name": "Probenpause",
+      "description": "Dein Schauspieler kehrt nach der Szene auf die Hand zurück.",
+      "icon": "Coffee"
+    },
+    {
+      "id": "claqueure",
+      "name": "Claqueure",
+      "description": "+1 Applaus sofort, unabhängig vom Szenenausgang.",
+      "icon": "HandMetal"
+    },
+    {
+      "id": "websiteHype",
+      "name": "Website-Hype",
+      "description": "Ziehe nach der Szene 2 Aktionskarten.",
+      "photo": "/cards/Logge.webp",
+      "icon": "Globe"
+    }
+  ]
+}

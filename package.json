@@ -1,0 +1,27 @@
+{
+  "name": "rampenlicht",
+  "version": "1.0.0",
+  "description": "Rampenlicht – Online-Kartenspiel des Kolpingtheaters Ramsen (2-4 Spieler)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "cards": "tsx scripts/build-cards.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:client": "npm run build --prefix client",
+    "build:server": "npm run build --prefix server",
+    "build": "npm run build:client && npm run build:server",
+    "start": "npm start --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev": "npm run dev:server"
+  },
+  "keywords": ["kartenspiel", "theater", "multiplayer", "kolpingtheater"],
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "sharp": "^0.34.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

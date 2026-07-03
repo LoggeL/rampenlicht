@@ -1,0 +1,834 @@
+{
+  "plays": [
+    {
+      "play": "Die Geschichte der Black Swan",
+      "slug": "black-swan",
+      "year": 2016,
+      "location": "Kreativbühne",
+      "gallery": false
+    },
+    {
+      "play": "Verrat im Kloster",
+      "slug": "kloster",
+      "year": 2017,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Bluttribut",
+      "slug": "bluttribut",
+      "year": 2018,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Dystopia",
+      "slug": "dystopia",
+      "year": 2019,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Der Kristall der Träume",
+      "slug": "kristall",
+      "year": 2020,
+      "location": null,
+      "gallery": true
+    },
+    {
+      "play": "Malleus Maleficarum",
+      "slug": "maleficarum",
+      "year": 2021,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Goldfieber",
+      "slug": "goldfieber",
+      "year": 2022,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Traum von Freiheit",
+      "slug": "freiheit",
+      "year": 2023,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Sagenhaft",
+      "slug": "sagenhaft",
+      "year": 2023,
+      "location": "Kreativbühne",
+      "gallery": true
+    },
+    {
+      "play": "Nexus",
+      "slug": "nexus",
+      "year": 2024,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Eine höllische Herausforderung",
+      "slug": "hell",
+      "year": 2024,
+      "location": "Kreativbühne",
+      "gallery": true
+    },
+    {
+      "play": "Anno 1146",
+      "slug": "anno",
+      "year": 2025,
+      "location": "Open-Air-Bühne",
+      "gallery": true
+    },
+    {
+      "play": "Schicksalsfäden",
+      "slug": "schicksal",
+      "year": 2025,
+      "location": "Kreativbühne",
+      "gallery": true
+    },
+    {
+      "play": "Creepshow",
+      "slug": "creepshow",
+      "year": 2026,
+      "location": "Open-Air-Bühne",
+      "gallery": false
+    }
+  ],
+  "current": [
+    {
+      "id": "Carina",
+      "roles": [
+        "Jacky",
+        "Prinzessin Helen",
+        "Lisa",
+        "Cobra",
+        "Kaiserin Theresa",
+        "Helene",
+        "Maggy",
+        "Marry Reed",
+        null,
+        "Alesa",
+        null,
+        "Maribel / Mathilde",
+        null,
+        "Drusilla"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Elena",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Johanna",
+        "Aria",
+        "Lucy",
+        "Johanna",
+        "Eurydike",
+        "Lucy"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Fernanda",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Magd",
+        "Ensemble",
+        "Mammonia",
+        "Gräfin Hedwig",
+        null,
+        "Tante Heideltraut von Storchensumpf"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Fynn",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "George",
+        "Admiral Rodrigo",
+        null,
+        "Ensemble",
+        null,
+        "Pater Rabanus",
+        null,
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Hendrik",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Karl"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Jakob",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Hermes",
+        "Bruno"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Jonas",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Jesse",
+        "Ensemble",
+        "Berthold von Winzingen",
+        "Ripper",
+        "Teufel",
+        "Berthold von Winzingen",
+        null,
+        "Vetter Viktor"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Jule",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Melinoe",
+        "Motte"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Julian",
+      "roles": [
+        "Bühnentechnik",
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Hofarzt",
+        "Ensemble",
+        "Jim / John",
+        "Ensemble",
+        "Bühnentechnik",
+        "Richter / Ensemble",
+        null,
+        "Ensemble",
+        null,
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Lena",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Nyx",
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Lina",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Rose",
+        "Ensemble",
+        "Junge Johanna/ Ensemble",
+        "Daria",
+        "Teufelchen",
+        "Emma (jung)",
+        "Lachesis",
+        "Fiona"
+      ],
+      "images": 3
+    },
+    {
+      "id": "LinaK",
+      "name": "Lina",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Athene",
+        "Portrait"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Logge",
+      "roles": [
+        null,
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Bestatter",
+        "Ensemble",
+        "Vater/Bote",
+        "KI",
+        null,
+        "Ensemble",
+        null,
+        "Bote / Diener"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Louis",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        "Arno",
+        "Pater Heinrich",
+        "Frank McConnel",
+        "Edward Teach “Blackbeard”",
+        null,
+        "Blade",
+        null,
+        "Barde Mattes",
+        null,
+        "Graf Thaddäus von Falkenstein"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Marcella",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Suzie"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Max",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Bill",
+        "Ensemble",
+        "Bühnentechnik",
+        "Ensemble",
+        null,
+        "Ensemble",
+        null,
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Maximilian",
+      "roles": [
+        null,
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Zeitungsausträger",
+        "Ensemble",
+        null,
+        "Ensemble",
+        null,
+        "Ensemble",
+        null,
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Nela",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Junge Marie/ Ensemble",
+        "Freya",
+        "Teufelchen",
+        "Marie (jung)",
+        "Atropos",
+        "Felia"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Nele",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Annie",
+        "Megan",
+        "Marie",
+        "Vega",
+        "Seele 2/Gabriel",
+        "Marie",
+        null,
+        "Prinzessin Iset"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Niko",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Will",
+        "Ensemble",
+        "Knappe/ Ensemble",
+        "Jakko",
+        "Beelzebub",
+        "Knappe Fridolin",
+        "Pan",
+        "Praktikant Emil"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Nora",
+      "roles": [
+        null,
+        null,
+        "Ensemble",
+        "Ensemble",
+        "Ensemble",
+        "Katharina",
+        "Lisa",
+        "Jolene",
+        "Chronistin",
+        "Sybella Chrome",
+        "Seele 1/Prof. Dr. Dr. Glutheiß",
+        "Agnes",
+        null,
+        "Portrait"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Raphael",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Liebhaber/ Ensemble",
+        null,
+        null,
+        "Ensemble",
+        "Hades",
+        "Diener"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Sebastian",
+      "roles": [
+        "Regie",
+        "Ensemble / Regie",
+        "Albert / Regie",
+        "Ensemble / Regie",
+        "Ensemble / Regie",
+        "Ensemble / Regie",
+        "Doc William Mc Allister / Regie",
+        "Capitan Javier / Regie",
+        "Regie",
+        "Dante / Regie",
+        "Regie",
+        "Konrad / Regie",
+        null,
+        "Butler Wilson / Regie"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Sophie",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Johanna (jung)",
+        "Klotho",
+        "Mia"
+      ],
+      "placeholderAvatar": false,
+      "images": 3
+    },
+    {
+      "id": "Theresa",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Emma",
+        "Nyra",
+        "Lillith",
+        "Emma",
+        null,
+        "Clara"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Till",
+      "roles": [
+        null,
+        "Mattes",
+        "Hans",
+        "Python",
+        "Archibald",
+        "Barde Mattes",
+        "Eddie",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Herr Schniebli"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Tobias",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        "Ensemble",
+        "Ensemble",
+        "Edward Smith",
+        "Ensemble",
+        "Bär/ Ensemble",
+        "Barkeeper",
+        null,
+        "Ensemble",
+        null,
+        "Jacques"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Vanessa",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Monster",
+        "Delya Delloraine",
+        "Engel",
+        "Ensemble",
+        "Persephone",
+        "Ensemble"
+      ],
+      "images": 3
+    },
+    {
+      "id": "Yunus",
+      "roles": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Technik",
+        "Thomas",
+        "Jack Rackham",
+        null,
+        "Xion Venom",
+        null,
+        "Lothar von Greifenfels",
+        null,
+        "Dr. Adrian Düsterwald"
+      ],
+      "images": 3
+    }
+  ],
+  "tech": [
+    {
+      "id": "Cathrin",
+      "jobs": [
+        {
+          "job": "Kostüme",
+          "icon": "scissors"
+        }
+      ],
+      "images": 2,
+      "since": 2025
+    },
+    {
+      "id": "Christian",
+      "jobs": [
+        {
+          "job": "Bühnentechnik",
+          "icon": "settings"
+        },
+        {
+          "job": "Videotechnik",
+          "icon": "camera"
+        }
+      ],
+      "images": 2,
+      "since": 2020
+    },
+    {
+      "id": "Daniel",
+      "placeholderAvatar": true,
+      "jobs": [
+        {
+          "job": "Lichttechnik",
+          "icon": "lightbulb"
+        }
+      ],
+      "images": 1,
+      "since": 2021
+    },
+    {
+      "id": "Florian",
+      "icon": "settings",
+      "jobs": [
+        {
+          "job": "Lichttechnik",
+          "icon": "lightbulb"
+        }
+      ],
+      "images": 3,
+      "since": 2020
+    },
+    {
+      "id": "Jonas",
+      "icon": "lightbulb",
+      "jobs": [
+        {
+          "job": "Lichttechnik",
+          "icon": "lightbulb"
+        }
+      ],
+      "images": 3,
+      "since": 2024
+    },
+    {
+      "id": "Julian",
+      "jobs": [
+        {
+          "job": "Bühnentechnik",
+          "icon": "settings"
+        }
+      ],
+      "images": 3,
+      "since": 2016
+    },
+    {
+      "id": "Leo",
+      "icon": "settings",
+      "jobs": [
+        {
+          "job": "Bühnentechnik",
+          "icon": "settings"
+        },
+        {
+          "job": "Fotografie",
+          "icon": "camera"
+        }
+      ],
+      "images": 2,
+      "since": 2022
+    },
+    {
+      "id": "Logge",
+      "jobs": [
+        {
+          "job": "Website",
+          "icon": "explore"
+        }
+      ],
+      "images": 3,
+      "since": 2020
+    },
+    {
+      "id": "Philipp",
+      "jobs": [
+        {
+          "job": "Bühnentechnik",
+          "icon": "settings"
+        }
+      ],
+      "images": 2,
+      "since": 2024
+    },
+    {
+      "id": "Maren",
+      "icon": "lightbulb",
+      "jobs": [
+        {
+          "job": "Bühnentechnik",
+          "icon": "settings"
+        }
+      ],
+      "images": 2,
+      "since": 2025
+    },
+    {
+      "id": "Wolfgang",
+      "icon": "headphones",
+      "jobs": [
+        {
+          "job": "Tontechnik",
+          "icon": "headphones"
+        }
+      ],
+      "images": 2,
+      "since": 2017
+    },
+    {
+      "id": "Ursula",
+      "jobs": [
+        {
+          "job": "Tontechnik",
+          "icon": "audio-lines"
+        }
+      ],
+      "images": 2,
+      "since": 2017
+    }
+  ]
+}
