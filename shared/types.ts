@@ -17,6 +17,8 @@ export interface LobbyPlayer {
 export interface RoomView {
   code: string;
   status: RoomStatus;
+  /** Spieler-Id des Empfängers dieser View */
+  selfId: string;
   players: LobbyPlayer[];
   game: GameView | null;
   /** Server-Deadline (ms epoch) der laufenden Phase, null = kein Timer */

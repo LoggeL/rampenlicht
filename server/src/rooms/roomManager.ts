@@ -387,6 +387,7 @@ export class RoomManager {
     return {
       code: room.code,
       status: room.status,
+      selfId: playerId,
       players: room.players.map((p) => ({
         id: p.playerId,
         nickname: p.nickname,
