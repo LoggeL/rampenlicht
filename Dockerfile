@@ -1,7 +1,7 @@
 # Multi-Stage: Vite-Client baut nach server/public, Server-TS nach dist.
 # node:24 wegen stabilem node:sqlite (Accounts/Stats).
 
-FROM node:24-alpine AS builder
+FROM node:24.24.0-alpine AS builder
 
 WORKDIR /app
 
@@ -19,7 +19,7 @@ RUN npm run build --prefix client
 RUN npm run build --prefix server
 RUN npm prune --omit=dev --prefix server
 
-FROM node:24-alpine
+FROM node:24.24.0-alpine
 
 WORKDIR /app/server
 
